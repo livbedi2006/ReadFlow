@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "770909204891",
+    "project_id": "bookflow-174be",
+    "storage_bucket": "bookflow-174be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:770909204891:android:7fce2c340174933338f13e",
+        "android_client_info": {
+          "package_name": "com.bookflow.readerease"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "770909204891-9l0tsko1boba054gbcp7v4pi489cqe8s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bookflow.readerease",
+            "certificate_hash": "7ba0a8ee69df9cbb197029e4848b36d2eaf8a974"
+          }
+        },
+        {
+          "client_id": "770909204891-1sgsu26iksqlsfi3j3eh88p1ap9fae6r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXsVDulNRogFEtwmQDsWLsAN72ZkYigmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "770909204891-1sgsu26iksqlsfi3j3eh88p1ap9fae6r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
