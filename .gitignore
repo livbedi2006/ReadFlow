@@ -11,3 +11,12 @@ venv/
 
 # Database
 *.db
+# Firebase Admin SDK credentials
+serviceAccountKey.json
+**/serviceAccountKey.json
+*firebase-adminsdk*.json
+
+# Python environment and secrets
+.env
+.env.*
+!.env.example
